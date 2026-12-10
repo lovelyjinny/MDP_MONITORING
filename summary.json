@@ -3,14 +3,14 @@
  "stage": 2,
  "unit": "건",
  "asof": "2026-12-09",
- "generated": "2026-12-10 09:53:36",
+ "generated": "2026-12-10 10:07:54",
  "source": "글로벌 MDP 관리 판 · SAP 발주관리 실적 최종일 기준 · 웹 게시본",
  "key": [
   {
    "name": "지연 오더",
-   "value": 5,
+   "value": 6,
    "unit": "건",
-   "text": "5건",
+   "text": "6건",
    "better": "down"
   },
   {
@@ -43,13 +43,6 @@
    "deadline": "2026-11-27"
   },
   {
-   "what": "메종키츠네(MAISONKITSUNE) — 출고 단계 +9일 지연 · 구간 담당 물류팀",
-   "size": 179,
-   "unit": "백만",
-   "size_text": "179백만",
-   "deadline": "2026-11-30"
-  },
-  {
    "what": "댄존(DANJOHN) — 출고 단계 +9일 지연 · 구간 담당 물류팀",
    "size": 141,
    "unit": "백만",
@@ -62,6 +55,13 @@
    "unit": "백만",
    "size_text": "46백만",
    "deadline": "2026-12-01"
+  },
+  {
+   "what": "메종키츠네(MAISONKITSUNE) — 면허 단계 +3일 지연 · 구간 담당 무역팀",
+   "size": 272,
+   "unit": "백만",
+   "size_text": "272백만",
+   "deadline": "2026-12-06"
   }
  ]
 }
