@@ -2,8 +2,8 @@
  "board": "mdp",
  "stage": 2,
  "unit": "건",
- "asof": "2026-12-10",
- "generated": "2026-12-11 07:59:07",
+ "asof": "2026-12-11",
+ "generated": "2026-12-12 09:12:58",
  "source": "글로벌 MDP 관리 판 · SAP 발주관리 실적 최종일 기준 · 웹 게시본",
  "key": [
   {
@@ -22,42 +22,42 @@
   },
   {
    "name": "진행 중 오더",
-   "value": 84,
+   "value": 82,
    "unit": "건",
-   "text": "84건"
+   "text": "82건"
   }
  ],
  "blocked": [
   {
-   "what": "띠어리(THEORY) — 출고 단계 +193일 지연 · 구간 담당 물류팀",
+   "what": "띠어리(THEORY) — 출고 단계 +194일 지연 · 구간 담당 물류팀",
    "size": 1,
    "unit": "백만",
    "size_text": "1백만",
    "deadline": "2026-05-31"
   },
   {
-   "what": "이자벨마랑(ISABELMARANTET — 면허 단계 +13일 지연 · 구간 담당 무역팀",
+   "what": "이자벨마랑(ISABELMARANTET — 면허 단계 +14일 지연 · 구간 담당 무역팀",
    "size": 9,
    "unit": "백만",
    "size_text": "9백만",
    "deadline": "2026-11-27"
   },
   {
-   "what": "댄존(DANJOHN) — 출고 단계 +10일 지연 · 구간 담당 물류팀",
+   "what": "댄존(DANJOHN) — 출고 단계 +11일 지연 · 구간 담당 물류팀",
    "size": 141,
    "unit": "백만",
    "size_text": "141백만",
    "deadline": "2026-11-30"
   },
   {
-   "what": "47브랜드 — 등록 단계 +9일 지연 · 구간 담당 물류팀",
+   "what": "47브랜드 — 등록 단계 +10일 지연 · 구간 담당 물류팀",
    "size": 46,
    "unit": "백만",
    "size_text": "46백만",
    "deadline": "2026-12-01"
   },
   {
-   "what": "메종키츠네(MAISONKITSUNE) — 면허 단계 +4일 지연 · 구간 담당 무역팀",
+   "what": "메종키츠네(MAISONKITSUNE) — 면허 단계 +5일 지연 · 구간 담당 무역팀",
    "size": 272,
    "unit": "백만",
    "size_text": "272백만",
